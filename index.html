@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Máy tính đơn giản</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>KẾT QUẢ:</h1>
+
+    <div class="card">
+      <label for="so1">Số thứ nhất:</label>
+      <input type="number" id="so1" placeholder="Nhập số thứ 1" />
+      <label for="so2">Số thứ hai:</label>
+      <input type="number" id="so2" placeholder="Nhập số thứ 2" />
+      <label for="pheptinh">THỰC HIỆN PHÉP TÍNH</label>
+      <div class="row">
+        <select id="pheptinh" aria-label="Chọn phép tính">
+          <option value="add">CỘNG</option>
+          <option value="sub">TRỪ</option>
+          <option value="mul">NHÂN</option>
+          <option value="div">CHIA</option>
+          <option value="mod">CHIA DƯ</option>
+          <option value="pow">LŨY THỪA</option>
+        </select>
+        <button id="btnTinh">TÍNH</button>
+        <button id="btnLamLai" class="secondary">LÀM LẠI</button>
+      </div>
+      <div id="ketqua" class="result">Kết quả sẽ hiển thị tại đây.</div>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
